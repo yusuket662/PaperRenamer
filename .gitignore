@@ -1,0 +1,23 @@
+# --- Python関連のゴミファイル ---
+__pycache__/
+*.py[cod]
+
+# --- Macのシステムファイル ---
+.DS_Store
+
+# --- 仮想環境（もし作っていたら） ---
+venv/
+env/
+.env
+
+# --- PyInstallerが作るビルド用ファイル（配布物以外は不要） ---
+build/
+*.spec
+
+# --- 【重要】個人情報や設定ファイル（絶対にアップしない） ---
+config.json
+app_config.json
+
+# --- ユーザーのデータ（論文PDFや生成されたBibTeX） ---
+*.pdf
+*.bib
